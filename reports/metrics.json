@@ -1,0 +1,56 @@
+{
+  "original_rows": 10000,
+  "unique_review_texts": 300,
+  "train_samples": 240,
+  "test_samples": 60,
+  "split": "80/20 stratified after exact-text deduplication",
+  "best_model": "TF-IDF + Logistic Regression",
+  "best_parameters": {
+    "classifier__C": 1.0,
+    "features__min_df": 1,
+    "features__ngram_range": [
+      1,
+      2
+    ],
+    "features__sublinear_tf": false
+  },
+  "best_cv_macro_f1": 0.9958292603453895,
+  "test_accuracy": 1.0,
+  "test_precision_macro": 1.0,
+  "test_recall_macro": 1.0,
+  "test_f1_macro": 1.0,
+  "classification_report": {
+    "Negative": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 20.0
+    },
+    "Neutral": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 20.0
+    },
+    "Positive": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 20.0
+    },
+    "accuracy": 1.0,
+    "macro avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 60.0
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 60.0
+    }
+  },
+  "dataset_limitation": "10,000 rows contain only 300 unique reviews; evaluate on a larger independent dataset."
+}

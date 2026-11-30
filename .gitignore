@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+anaconda_projects/
+notebooks/sentiment_analysis.ipynb
+reports/confusion_matrics.png
+notebooks/sentiment_model.pkl
